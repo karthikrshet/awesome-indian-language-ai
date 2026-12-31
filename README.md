@@ -6,10 +6,11 @@
 
 Most AI tools are made for English first. This list has the ones that work for Indian languages today: models made in India for Indian languages, and general tools where the support for at least one Indian language is confirmed in the project itself.
 
-**71 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**71 hand-picked projects**, checked every week for dead links, archived projects and missing licences. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
+- [Most Starred](#most-starred)
 - [Before You Build](#before-you-build)
 - [Speech to Text](#speech-to-text)
 - [Text to Speech](#text-to-speech)
@@ -21,6 +22,16 @@ Most AI tools are made for English first. This list has the ones that work for I
 - [Sarvam AI Tools](#sarvam-ai-tools)
 - [Benchmarks and Datasets](#benchmarks-and-datasets)
 - [Collecting and Labelling Data](#collecting-and-labelling-data)
+- [Related Lists](#related-lists)
+- [More Awesome Lists](#more-awesome-lists)
+- [Contributing](#contributing)
+
+## Most Starred
+
+The ten projects in this list with the most stars on GitHub. This table updates itself every week.
+
+<!-- stars:start -->
+<!-- stars:end -->
 
 ## Before You Build
 
@@ -170,3 +181,49 @@ Make your own dataset.
 - [Anudesh](https://github.com/AI4Bharat/Anudesh) - Platform for collecting and labelling data for language models.
 
 **[Back to top](#contents)**
+
+## Related Lists
+
+- [indicnlp_catalog](https://github.com/AI4Bharat/indicnlp_catalog) - Catalogue of datasets, models and papers for Indian languages.
+
+**[Back to top](#contents)**
+
+## More Awesome Lists
+
+Other curated lists from the same maintainer:
+
+- [Awesome Open Source Projects](https://github.com/karthikrshet/awesome-open-source-projects) - open source projects by the curator and by anyone who adds one.
+- [Awesome Local Emulators](https://github.com/karthikrshet/awesome-local-emulators) - tools that run clouds, databases, payments and AI APIs on your own machine.
+- [Awesome Final Year Projects](https://github.com/karthikrshet/awesome-final-year-projects) - projects that computer science students can run, study and build on.
+- [Awesome MCP Security](https://github.com/karthikrshet/awesome-mcp-security) - scanners, gateways and guardrails for MCP servers and AI agents.
+- [Awesome AI Agent Reliability](https://github.com/karthikrshet/awesome-ai-agent-reliability) - open-source tools for making AI agents reliable in production.
+- [Awesome Claude Skills](https://github.com/karthikrshet/awesome-claude-skills) - Claude skills, Claude Code plugins and agent skills.
+- [Awesome Coding Agents](https://github.com/karthikrshet/awesome-coding-agents) - open-source AI coding agents and the tools around them.
+- [Awesome Indian Payments](https://github.com/karthikrshet/awesome-indian-payments) - open-source SDKs and tools for building payments in India.
+
+**[Back to top](#contents)**
+
+## Contributing
+
+Do you know a project that belongs here, or did you make one? Add it in five steps:
+
+1. Star this repository.
+2. [Open README.md for editing](https://github.com/karthikrshet/awesome-indian-language-ai/edit/main/README.md). GitHub makes a copy for you.
+3. Go to the section that fits, and add one line at the end of it:
+
+   ```
+   - [repo-name](https://github.com/owner/repo-name) - One sentence on what it does, ending with a period.
+   ```
+
+4. Press **Commit changes**, then **Propose changes**, then **Create pull request**. Use the title `Add repo-name`.
+5. Wait for the check. It tells you if something needs a fix.
+
+You do not need to change the number of projects or the star table, because they update themselves. The [contributing guide](CONTRIBUTING.md) has the rules and the steps for the command line.
+
+Found a broken link or an archived project? [Open an issue](https://github.com/karthikrshet/awesome-indian-language-ai/issues/new/choose).
+
+## License
+
+[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](LICENSE)
+
+Curated by [Karthik Rajesh Shet](https://github.com/karthikrshet) ([karthikshet.com](https://karthikshet.com)). The list includes some of his own projects. To the extent possible under law, the curator has waived all copyright to this list.
