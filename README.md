@@ -6,7 +6,7 @@
 
 Most AI tools are made for English first. This list has the ones that work for Indian languages today: models made in India for Indian languages, and general tools where the support for at least one Indian language is confirmed in the project itself.
 
-**28 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**40 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -14,6 +14,7 @@ Most AI tools are made for English first. This list has the ones that work for I
 - [Speech to Text](#speech-to-text)
 - [Text to Speech](#text-to-speech)
 - [Translation](#translation)
+- [Scripts, Typing and Text](#scripts-typing-and-text)
 
 ## Before You Build
 
@@ -69,5 +70,24 @@ Between Indian languages and English.
 - [translations](https://github.com/mozilla/translations) - Training and engine of the offline translation in Firefox, with settings for Tamil among others.
 - [CTranslate2](https://github.com/OpenNMT/CTranslate2) - Runs translation models fast, and IndicTrans2 has models in its format.
 - [Chitralekha](https://github.com/AI4Bharat/Chitralekha) - Platform for subtitles, translation and voice-over of videos in Indian languages.
+
+**[Back to top](#contents)**
+
+## Scripts, Typing and Text
+
+Work with the text itself.
+
+- [IndicXlit](https://github.com/AI4Bharat/IndicXlit) - Model that converts between Roman and native script for 21 Indian languages.
+- [indic_transliteration_py](https://github.com/indic-transliteration/indic_transliteration_py) - Python library that converts text between Indian scripts and Roman schemes.
+- [aksharamukha](https://github.com/virtualvinodh/aksharamukha) - Converts text between the scripts of South Asia, old ones included.
+- [govarnam](https://github.com/varnamproject/govarnam) - Library for typing Indian languages on an English keyboard.
+- [keyman](https://github.com/keymanapp/keyman) - Keyboards for typing in many languages on computers and phones.
+- [open-tamil](https://github.com/Ezhil-Language-Foundation/open-tamil) - Python tools for Tamil text.
+- [mlmorph](https://github.com/santhoshtr/mlmorph) - Finds the parts of Malayalam words and builds words from parts.
+- [vidyut](https://github.com/ambuda-org/vidyut) - Tools for Sanskrit: word forms, sandhi, metre and script conversion.
+- [ambuda](https://github.com/ambuda-org/ambuda) - Online Sanskrit library with texts and dictionaries.
+- [spaCy](https://github.com/explosion/spaCy) - Language processing library with basic support for Hindi, Kannada, Tamil, Telugu and more.
+- [stanza](https://github.com/stanfordnlp/stanza) - Language processing library from Stanford with models for Hindi and Tamil, among many others.
+- [cltk](https://github.com/cltk/cltk) - Language processing for old languages, with Sanskrit among them.
 
 **[Back to top](#contents)**
