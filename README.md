@@ -6,12 +6,13 @@
 
 Most AI tools are made for English first. This list has the ones that work for Indian languages today: models made in India for Indian languages, and general tools where the support for at least one Indian language is confirmed in the project itself.
 
-**14 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**21 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
 - [Before You Build](#before-you-build)
 - [Speech to Text](#speech-to-text)
+- [Text to Speech](#text-to-speech)
 
 ## Before You Build
 
@@ -39,5 +40,19 @@ Turn spoken Indian languages into text.
 - [Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR) - Speech recognition models with Hindi among the supported languages.
 - [IndicWav2Vec2](https://github.com/AI4Bharat/IndicWav2Vec2) - Scripts for preparing speech data and training IndicWav2Vec2 models.
 - [speech_recognition](https://github.com/Uberi/speech_recognition) - Python library with one interface for several speech recognition engines, Whisper and Vosk included.
+
+**[Back to top](#contents)**
+
+## Text to Speech
+
+Voices for Indian languages.
+
+- [Indic-TTS](https://github.com/AI4Bharat/Indic-TTS) - Text to speech models for Indian languages from AI4Bharat.
+- [Fastspeech2_HS](https://github.com/smtiitm/Fastspeech2_HS) - Text to speech models for 16 Indian languages, with a male and a female voice.
+- [piper1-gpl](https://github.com/OHF-Voice/piper1-gpl) - Fast local text to speech with voices for Hindi, Malayalam and Telugu.
+- [kokoro](https://github.com/hexgrad/kokoro) - Small text to speech model with Hindi voices.
+- [pocket-tts](https://github.com/kyutai-labs/pocket-tts) - Text to speech that runs on a normal processor, with a Hindi version from the community.
+- [espeak-ng](https://github.com/espeak-ng/espeak-ng) - Compact speech synthesizer for Hindi, Kannada, Tamil, Telugu, Marathi, Bengali and more.
+- [gTTS](https://github.com/pndurette/gTTS) - Python library for the voices of Google Translate, with Hindi, Kannada, Tamil and Telugu. It needs internet.
 
 **[Back to top](#contents)**
