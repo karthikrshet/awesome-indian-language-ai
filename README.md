@@ -69,7 +69,7 @@ Turn spoken Indian languages into text.
 - [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) - Offline speech toolkit for phones, boards and servers, with Hindi among its languages.
 - [omnilingual-asr](https://github.com/facebookresearch/omnilingual-asr) - Speech recognition models for more than 1,600 languages, with Hindi among them.
 - [Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR) - Speech recognition models with Hindi among the supported languages.
-- [IndicWav2Vec2](https://github.com/AI4Bharat/IndicWav2Vec2) - Scripts for preparing speech data and training IndicWav2Vec2 models.
+- [IndicWav2Vec](https://github.com/AI4Bharat/IndicWav2Vec) - Scripts for preparing speech data and training IndicWav2Vec2 models.
 - [speech_recognition](https://github.com/Uberi/speech_recognition) - Python library with one interface for several speech recognition engines, Whisper and Vosk included.
 
 **[Back to top](#contents)**
@@ -112,7 +112,7 @@ Work with the text itself.
 - [govarnam](https://github.com/varnamproject/govarnam) - Library for typing Indian languages on an English keyboard.
 - [keyman](https://github.com/keymanapp/keyman) - Keyboards for typing in many languages on computers and phones.
 - [open-tamil](https://github.com/Ezhil-Language-Foundation/open-tamil) - Python tools for Tamil text.
-- [mlmorph](https://github.com/santhoshtr/mlmorph) - Finds the parts of Malayalam words and builds words from parts.
+- [mlmorph](https://github.com/smc/mlmorph) - Finds the parts of Malayalam words and builds words from parts.
 - [vidyut](https://github.com/ambuda-org/vidyut) - Tools for Sanskrit: word forms, sandhi, metre and script conversion.
 - [ambuda](https://github.com/ambuda-org/ambuda) - Online Sanskrit library with texts and dictionaries.
 - [spaCy](https://github.com/explosion/spaCy) - Language processing library with basic support for Hindi, Kannada, Tamil, Telugu and more.
@@ -178,7 +178,6 @@ Measure your app and train your models.
 - [vistaar](https://github.com/AI4Bharat/vistaar) - 59 speech recognition benchmarks for Indian languages, with training data.
 - [IndicSUPERB](https://github.com/AI4Bharat/IndicSUPERB) - Benchmark of 6 speech tasks in 12 Indian languages.
 - [MILU](https://github.com/AI4Bharat/MILU) - Knowledge test for language models in Indian languages.
-- [indic-gen-bench](https://github.com/google-research-datasets/indic-gen-bench) - Tests how well language models write in Indian languages.
 - [BharatSceneTextDataset](https://github.com/Bhashini-IITJ/BharatSceneTextDataset) - Photos with text in 11 Indian languages and English, for training OCR.
 - [data](https://github.com/alar-dict/data) - Kannada to English dictionary with more than 150,000 entries.
 
