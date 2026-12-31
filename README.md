@@ -6,13 +6,14 @@
 
 Most AI tools are made for English first. This list has the ones that work for Indian languages today: models made in India for Indian languages, and general tools where the support for at least one Indian language is confirmed in the project itself.
 
-**21 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**28 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
 - [Before You Build](#before-you-build)
 - [Speech to Text](#speech-to-text)
 - [Text to Speech](#text-to-speech)
+- [Translation](#translation)
 
 ## Before You Build
 
@@ -54,5 +55,19 @@ Voices for Indian languages.
 - [pocket-tts](https://github.com/kyutai-labs/pocket-tts) - Text to speech that runs on a normal processor, with a Hindi version from the community.
 - [espeak-ng](https://github.com/espeak-ng/espeak-ng) - Compact speech synthesizer for Hindi, Kannada, Tamil, Telugu, Marathi, Bengali and more.
 - [gTTS](https://github.com/pndurette/gTTS) - Python library for the voices of Google Translate, with Hindi, Kannada, Tamil and Telugu. It needs internet.
+
+**[Back to top](#contents)**
+
+## Translation
+
+Between Indian languages and English.
+
+- [IndicTrans2](https://github.com/AI4Bharat/IndicTrans2) - Translation models for all 22 scheduled Indian languages.
+- [IndicTransToolkit](https://github.com/VarunGumma/IndicTransToolkit) - Python toolkit that prepares and cleans up text for IndicTrans2.
+- [argos-translate](https://github.com/argosopentech/argos-translate) - Offline translation library in Python with Hindi among its languages.
+- [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) - Translation API that you host yourself, built on Argos Translate.
+- [translations](https://github.com/mozilla/translations) - Training and engine of the offline translation in Firefox, with settings for Tamil among others.
+- [CTranslate2](https://github.com/OpenNMT/CTranslate2) - Runs translation models fast, and IndicTrans2 has models in its format.
+- [Chitralekha](https://github.com/AI4Bharat/Chitralekha) - Platform for subtitles, translation and voice-over of videos in Indian languages.
 
 **[Back to top](#contents)**
