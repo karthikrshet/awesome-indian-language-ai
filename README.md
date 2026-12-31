@@ -6,7 +6,7 @@
 
 Most AI tools are made for English first. This list has the ones that work for Indian languages today: models made in India for Indian languages, and general tools where the support for at least one Indian language is confirmed in the project itself.
 
-**61 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**68 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -19,6 +19,7 @@ Most AI tools are made for English first. This list has the ones that work for I
 - [Language Models](#language-models)
 - [Voice Agents and Chatbots](#voice-agents-and-chatbots)
 - [Sarvam AI Tools](#sarvam-ai-tools)
+- [Benchmarks and Datasets](#benchmarks-and-datasets)
 
 ## Before You Build
 
@@ -142,5 +143,19 @@ Official code from Sarvam AI. The API needs an account.
 - [sarvam-ai-cookbook](https://github.com/sarvamai/sarvam-ai-cookbook) - Examples and complete projects for the Sarvam API.
 - [sarvam-mcp](https://github.com/sarvamai/sarvam-mcp) - MCP server that gives AI agents the speech, translation and chat models of Sarvam.
 - [skills](https://github.com/sarvamai/skills) - Skills that teach coding agents to use the Sarvam SDK correctly.
+
+**[Back to top](#contents)**
+
+## Benchmarks and Datasets
+
+Measure your app and train your models.
+
+- [dhaisau](https://github.com/karthikrshet/dhaisau) - Tests how well speech AI hears Indian money amounts in Hindi, Kannada and English.
+- [vistaar](https://github.com/AI4Bharat/vistaar) - 59 speech recognition benchmarks for Indian languages, with training data.
+- [IndicSUPERB](https://github.com/AI4Bharat/IndicSUPERB) - Benchmark of 6 speech tasks in 12 Indian languages.
+- [MILU](https://github.com/AI4Bharat/MILU) - Knowledge test for language models in Indian languages.
+- [indic-gen-bench](https://github.com/google-research-datasets/indic-gen-bench) - Tests how well language models write in Indian languages.
+- [BharatSceneTextDataset](https://github.com/Bhashini-IITJ/BharatSceneTextDataset) - Photos with text in 11 Indian languages and English, for training OCR.
+- [data](https://github.com/alar-dict/data) - Kannada to English dictionary with more than 150,000 entries.
 
 **[Back to top](#contents)**
