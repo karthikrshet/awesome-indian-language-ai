@@ -6,7 +6,7 @@
 
 Most AI tools are made for English first. This list has the ones that work for Indian languages today: models made in India for Indian languages, and general tools where the support for at least one Indian language is confirmed in the project itself.
 
-**68 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**71 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -20,6 +20,7 @@ Most AI tools are made for English first. This list has the ones that work for I
 - [Voice Agents and Chatbots](#voice-agents-and-chatbots)
 - [Sarvam AI Tools](#sarvam-ai-tools)
 - [Benchmarks and Datasets](#benchmarks-and-datasets)
+- [Collecting and Labelling Data](#collecting-and-labelling-data)
 
 ## Before You Build
 
@@ -157,5 +158,15 @@ Measure your app and train your models.
 - [indic-gen-bench](https://github.com/google-research-datasets/indic-gen-bench) - Tests how well language models write in Indian languages.
 - [BharatSceneTextDataset](https://github.com/Bhashini-IITJ/BharatSceneTextDataset) - Photos with text in 11 Indian languages and English, for training OCR.
 - [data](https://github.com/alar-dict/data) - Kannada to English dictionary with more than 150,000 entries.
+
+**[Back to top](#contents)**
+
+## Collecting and Labelling Data
+
+Make your own dataset.
+
+- [common-voice](https://github.com/common-voice/common-voice) - Website of Mozilla Common Voice, where people give recordings of their language.
+- [Shoonya](https://github.com/AI4Bharat/Shoonya) - Platform for labelling text and speech in Indian languages.
+- [Anudesh](https://github.com/AI4Bharat/Anudesh) - Platform for collecting and labelling data for language models.
 
 **[Back to top](#contents)**
