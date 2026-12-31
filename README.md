@@ -6,7 +6,7 @@
 
 Most AI tools are made for English first. This list has the ones that work for Indian languages today: models made in India for Indian languages, and general tools where the support for at least one Indian language is confirmed in the project itself.
 
-**58 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**61 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -18,6 +18,7 @@ Most AI tools are made for English first. This list has the ones that work for I
 - [Reading Text in Images](#reading-text-in-images)
 - [Language Models](#language-models)
 - [Voice Agents and Chatbots](#voice-agents-and-chatbots)
+- [Sarvam AI Tools](#sarvam-ai-tools)
 
 ## Before You Build
 
@@ -131,5 +132,15 @@ Build something that talks. Each of these has a connection to the Indian languag
 - [bolna](https://github.com/bolna-ai/bolna) - Platform for voice agents on phone calls, with Sarvam for listening and speaking.
 - [dograh](https://github.com/dograh-hq/dograh) - Voice agent platform that you host yourself, with Sarvam as one of the providers.
 - [Jugalbandi-Manager](https://github.com/OpenNyAI/Jugalbandi-Manager) - Platform for chatbots on WhatsApp and websites, made in India.
+
+**[Back to top](#contents)**
+
+## Sarvam AI Tools
+
+Official code from Sarvam AI. The API needs an account.
+
+- [sarvam-ai-cookbook](https://github.com/sarvamai/sarvam-ai-cookbook) - Examples and complete projects for the Sarvam API.
+- [sarvam-mcp](https://github.com/sarvamai/sarvam-mcp) - MCP server that gives AI agents the speech, translation and chat models of Sarvam.
+- [skills](https://github.com/sarvamai/skills) - Skills that teach coding agents to use the Sarvam SDK correctly.
 
 **[Back to top](#contents)**
