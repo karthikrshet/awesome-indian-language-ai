@@ -1,0 +1,14 @@
+{
+  "no_age_limit_sections": [
+    "Language Models",
+    "Benchmarks and Datasets"
+  ],
+  "no_age_limit": [
+    "AI4Bharat/Indic-TTS",
+    "AI4Bharat/IndicXlit"
+  ],
+  "licence_checked_by_hand": [
+    "ambuda-org/vidyut",
+    "virtualvinodh/aksharamukha"
+  ]
+}
