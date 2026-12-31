@@ -31,6 +31,18 @@ Most AI tools are made for English first. This list has the ones that work for I
 The ten projects in this list with the most stars on GitHub. This table updates itself every week.
 
 <!-- stars:start -->
+| Project | Stars | What it does |
+|---|---|---|
+| [whisper](https://github.com/openai/whisper) | 117.1k | Speech recognition model that knows Hindi, Tamil, Telugu, Kannada, Malayalam, Bengali and more. |
+| [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | 95.2k | OCR toolkit with models for Devanagari, Tamil and Telugu. |
+| [tesseract](https://github.com/tesseract-ocr/tesseract) | 78.2k | OCR engine and command line program for more than 100 languages. |
+| [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | 56.6k | Runs Whisper models on laptops and phones, without Python. |
+| [Handy](https://github.com/cjpais/Handy) | 44.5k | Desktop app that types what you say, offline, with Whisper among its models. |
+| [tesseract.js](https://github.com/naptha/tesseract.js) | 38.9k | Tesseract for the browser and Node.js. |
+| [spaCy](https://github.com/explosion/spaCy) | 34.2k | Language processing library with basic support for Hindi, Kannada, Tamil, Telugu and more. |
+| [EasyOCR](https://github.com/JaidedAI/EasyOCR) | 30.3k | OCR library in Python with Hindi, Kannada, Tamil and more. |
+| [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | 28.0k | Runs Whisper models faster and with less memory. |
+| [whisperX](https://github.com/m-bain/whisperX) | 27.3k | Adds word timing and speaker names to Whisper, with timing models for Hindi, Telugu and Malayalam. |
 <!-- stars:end -->
 
 ## Before You Build
