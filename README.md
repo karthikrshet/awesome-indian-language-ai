@@ -6,7 +6,7 @@
 
 Most AI tools are made for English first. This list has the ones that work for Indian languages today: models made in India for Indian languages, and general tools where the support for at least one Indian language is confirmed in the project itself.
 
-**40 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**47 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -15,6 +15,7 @@ Most AI tools are made for English first. This list has the ones that work for I
 - [Text to Speech](#text-to-speech)
 - [Translation](#translation)
 - [Scripts, Typing and Text](#scripts-typing-and-text)
+- [Reading Text in Images](#reading-text-in-images)
 
 ## Before You Build
 
@@ -89,5 +90,19 @@ Work with the text itself.
 - [spaCy](https://github.com/explosion/spaCy) - Language processing library with basic support for Hindi, Kannada, Tamil, Telugu and more.
 - [stanza](https://github.com/stanfordnlp/stanza) - Language processing library from Stanford with models for Hindi and Tamil, among many others.
 - [cltk](https://github.com/cltk/cltk) - Language processing for old languages, with Sanskrit among them.
+
+**[Back to top](#contents)**
+
+## Reading Text in Images
+
+OCR for documents, signs and photos.
+
+- [IndicPhotoOCR](https://github.com/Bhashini-IITJ/IndicPhotoOCR) - Finds and reads text in photos in Indian languages.
+- [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) - OCR toolkit with models for Devanagari, Tamil and Telugu.
+- [EasyOCR](https://github.com/JaidedAI/EasyOCR) - OCR library in Python with Hindi, Kannada, Tamil and more.
+- [tesseract](https://github.com/tesseract-ocr/tesseract) - OCR engine and command line program for more than 100 languages.
+- [tessdata_best](https://github.com/tesseract-ocr/tessdata_best) - Tesseract models with the best accuracy, including Devanagari, Kannada and Tamil.
+- [tesseract.js](https://github.com/naptha/tesseract.js) - Tesseract for the browser and Node.js.
+- [surya](https://github.com/datalab-to/surya) - OCR and page layout model that is tested on Hindi and many other languages.
 
 **[Back to top](#contents)**
