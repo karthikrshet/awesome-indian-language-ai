@@ -6,7 +6,7 @@
 
 Most AI tools are made for English first. This list has the ones that work for Indian languages today: models made in India for Indian languages, and general tools where the support for at least one Indian language is confirmed in the project itself.
 
-**71 hand-picked projects**, checked every week for dead links, archived projects and missing licences. If this list saves you time, star it so other developers can find it too.
+**70 hand-picked projects**, checked every week for dead links, archived projects and missing licences. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
