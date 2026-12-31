@@ -6,7 +6,7 @@
 
 Most AI tools are made for English first. This list has the ones that work for Indian languages today: models made in India for Indian languages, and general tools where the support for at least one Indian language is confirmed in the project itself.
 
-**47 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+**52 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
 
 ## Contents
 
@@ -16,6 +16,7 @@ Most AI tools are made for English first. This list has the ones that work for I
 - [Translation](#translation)
 - [Scripts, Typing and Text](#scripts-typing-and-text)
 - [Reading Text in Images](#reading-text-in-images)
+- [Language Models](#language-models)
 
 ## Before You Build
 
@@ -104,5 +105,17 @@ OCR for documents, signs and photos.
 - [tessdata_best](https://github.com/tesseract-ocr/tessdata_best) - Tesseract models with the best accuracy, including Devanagari, Kannada and Tamil.
 - [tesseract.js](https://github.com/naptha/tesseract.js) - Tesseract for the browser and Node.js.
 - [surya](https://github.com/datalab-to/surya) - OCR and page layout model that is tested on Hindi and many other languages.
+
+**[Back to top](#contents)**
+
+## Language Models
+
+Models and training code for Indian languages.
+
+- [IndicBERT](https://github.com/AI4Bharat/IndicBERT) - Text models, training data and a benchmark for Indian languages.
+- [IndicInstruct](https://github.com/AI4Bharat/IndicInstruct) - Airavata, a chat model for Hindi, with its training code and data.
+- [IndicLLMSuite](https://github.com/AI4Bharat/IndicLLMSuite) - Data and tools for training language models on Indian languages.
+- [tamil-llama](https://github.com/abhinand5/tamil-llama) - Language models for Tamil based on Llama 2.
+- [Indic-llm](https://github.com/adithya-s-k/Indic-llm) - Steps for teaching an open language model Kannada and other Indian languages.
 
 **[Back to top](#contents)**
