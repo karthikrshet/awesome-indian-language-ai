@@ -1,0 +1,43 @@
+# Awesome Indian Language AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+> A curated list of open-source speech, translation, text and language model tools for building apps in Hindi, Kannada, Tamil, Telugu and other Indian languages.
+
+[![GitHub stars](https://img.shields.io/github/stars/karthikrshet/awesome-indian-language-ai?style=flat)](https://github.com/karthikrshet/awesome-indian-language-ai/stargazers) [![Last commit](https://img.shields.io/github/last-commit/karthikrshet/awesome-indian-language-ai)](https://github.com/karthikrshet/awesome-indian-language-ai/commits) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
+Most AI tools are made for English first. This list has the ones that work for Indian languages today: models made in India for Indian languages, and general tools where the support for at least one Indian language is confirmed in the project itself.
+
+**14 hand-picked projects**. If this list saves you time, star it so other developers can find it too.
+
+## Contents
+
+- [Before You Build](#before-you-build)
+- [Speech to Text](#speech-to-text)
+
+## Before You Build
+
+- **Test with your own users.** Accents, dialects and mixed sentences such as Hinglish change the results a lot.
+- **Check the licence of the model as well.** It can be different from the licence of the code.
+- **Measure what matters in your app.** One wrong word in an amount or a name can be worse than ten small mistakes.
+
+**[Back to top](#contents)**
+
+## Speech to Text
+
+Turn spoken Indian languages into text.
+
+- [IndicConformerASR](https://github.com/AI4Bharat/IndicConformerASR) - Speech recognition models for all 22 official Indian languages.
+- [whisper](https://github.com/openai/whisper) - Speech recognition model that knows Hindi, Tamil, Telugu, Kannada, Malayalam, Bengali and more.
+- [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - Runs Whisper models on laptops and phones, without Python.
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper) - Runs Whisper models faster and with less memory.
+- [whisperX](https://github.com/m-bain/whisperX) - Adds word timing and speaker names to Whisper, with timing models for Hindi, Telugu and Malayalam.
+- [WhisperLive](https://github.com/collabora/WhisperLive) - Live transcription with Whisper models.
+- [buzz](https://github.com/chidiwilliams/buzz) - Desktop app that transcribes and translates audio offline with Whisper.
+- [Handy](https://github.com/cjpais/Handy) - Desktop app that types what you say, offline, with Whisper among its models.
+- [vosk-api](https://github.com/alphacep/vosk-api) - Offline speech recognition for phones, servers and small boards, with Hindi and Indian English.
+- [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) - Offline speech toolkit for phones, boards and servers, with Hindi among its languages.
+- [omnilingual-asr](https://github.com/facebookresearch/omnilingual-asr) - Speech recognition models for more than 1,600 languages, with Hindi among them.
+- [Qwen3-ASR](https://github.com/QwenLM/Qwen3-ASR) - Speech recognition models with Hindi among the supported languages.
+- [IndicWav2Vec2](https://github.com/AI4Bharat/IndicWav2Vec2) - Scripts for preparing speech data and training IndicWav2Vec2 models.
+- [speech_recognition](https://github.com/Uberi/speech_recognition) - Python library with one interface for several speech recognition engines, Whisper and Vosk included.
+
+**[Back to top](#contents)**
